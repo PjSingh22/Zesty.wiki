@@ -89,9 +89,12 @@
   * Unliking an item removes it from my `/liked-items`
 
 ## Follow
-### Follow User
+### Follow Shop
 * As a logged-in user, I should be able to follow a shop
-  * clicking "Follow shop" should add the shop to `/followed-shops` list
+  * clicking "Follow shop" should add the shop to `/followed-shops` list.
+### Unfollow Shop
+* As a logged-in user, I should be able to unfollow a shop
+  * clicking "unfollow shop" should remove it from my `/followed-shops` list.
 
 
 
