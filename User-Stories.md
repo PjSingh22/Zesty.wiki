@@ -80,4 +80,19 @@
   * clicking "Delete" should bring up a modal that asks if I want to delete my review
   * clicking "yes" should delete the review and remove it from the listing.
 
+## Likes
+### Like an Item
+* As a logged-in user, I should be able to like items
+ * Liking an item adds it to my `/liked-items`
+### Unlike an Item
+* As a logged-in user, I should be able to unlike an item
+  * Unliking an item removes it from my `/liked-items`
+
+## Follow
+### Follow User
+* As a logged-in user, I should be able to follow a shop
+  * clicking "Follow shop" should add the shop to `/followed-shops` list
+
+
+
 
