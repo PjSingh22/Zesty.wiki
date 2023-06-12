@@ -50,11 +50,13 @@
 ## Liked
 `POST /likes`
 * Create a like for an item
+
 `DELETE /likes/`
 * Deletes a like for an item
 
 ## follows
 `POST /follows`
 * Create a follow for a user
+
 `DELETE /follows`
 * Delete a follow for a user
