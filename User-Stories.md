@@ -60,8 +60,8 @@
   * Pressing "update" will update the changed fields with the new information
 ### As a user logged in, I should be able to delete my own listings
  * pressing delete on a listing I own should open up a prompt modal asking if I want to delete this item
- * clicking yes will delete the item and remove it from the site
- * clicking cancel will close the prompt and keep the listing there
+   * clicking yes will delete the item and remove it from the site
+   * clicking cancel will close the prompt and keep the listing there
 
 ## Reviews
 ### View Reviews
