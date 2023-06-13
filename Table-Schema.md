@@ -1,4 +1,4 @@
-![image](https://github.com/PjSingh22/Zesty/assets/47789898/3480b33b-9f6d-48d2-8181-2f132232c376)
+![image](https://github.com/PjSingh22/Zesty/assets/47789898/228b69b2-6e72-4b5a-ba91-3552d331958b)
 
 ### Backend Routes
 ## Users
