@@ -33,3 +33,6 @@ Zesty, a e-commerce side, is a website for users to be able to list and buy herb
 ## 8. User Profile
 *All users can visit a users profile and see the items they have for sale
 
+## 9. Cart
+All users can add, update, and delete items from their cart.
+
